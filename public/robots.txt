@@ -1,0 +1,6 @@
+User-agent: *
+Disallow:
+Disallow: /admin/
+Disallow: /login/
+Disallow: /register/
+Sitemap: https://ejcet.ai/sitemap.xml
